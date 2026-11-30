@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="profile-name">
+            <h1>PREMKUMAR</h1>
+            <p>✉️ premkumar.vivekanandhan@mail.com</p>
+            <p>☎️ +91 1234567890</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+        <div class="about">
+            <img alt="Profile"
+src="profile.jpg">
+            <div>
+                <h3>Hi, I'm Premkumar</h3>
+                <p>
+                    I am an aspiring full stack developer.
+                    I have completed the front end part of my course
+                    (HTML, CSS) and I am now learning JavaScript,
+                    React and Node.js. I enjoy building clean,
+                    responsive web pages and solving problems
+                    step by step. I am a quick learner and
+                    I love working in a team.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-box">
+            <div class="skill">
+                <div class="logo" style="background:#e34f26">H5</div>
+                <h4>HTML</h4>
+                <span>1 year experience</span>
+            </div>
+
+            <div class="skill">
+                <div class="logo" style="background:#1572b6">C3</div>
+                <h4>CSS</h4>
+                <span>1 year experience</span>
+            </div>
+
+            <div class="skill">
+                <div class="logo" style="background:#f0b400;color:#222">JS</div>
+                <h4>JavaScript</h4>
+                <span>6 months experience</span>
+            </div>
+
+            <div class="skill">
+                <div class="logo" style="background:#20232a;color:#61dafb">⚛️</div>
+                <h4>React</h4>
+                <span>3 months experience</span>
+            </div>
+
+            <div class="skill">
+                <div class="logo" style="background:#3c873a">N</div>
+                <h4>Node.js</h4>
+                <span>3 months experience</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="project">
+        <h2>Projects</h2>
+
+        <h4>Weather App</h4>
+        <ul>
+            <li>
+                Developed a weather app that shows live
+                temperature for any city using HTML, CSS,
+                JavaScript and a public weather API.
+            </li>
+        </ul>
+
+        <h4>To-Do List Manager</h4>
+        <ul>
+            <li>
+                Created a to-do list where tasks can be added,
+                completed and deleted, with data saved in
+                the browser using localStorage.
+            </li>
+        </ul>
+
+        <h4>Restaurant Website</h4>
+        <ul>
+            <li>
+                Built a responsive multi-page website for a
+                local restaurant with menu, gallery and
+                contact form using HTML and CSS.
+            </li>
+        </ul>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+
+        <div class="rec-list" id="rec-list">
+            <div class="rec">
+                "Premkumar is a dedicated learner who picks up
+                new concepts very fast and always helps teammates."
+                <small>- Mentor</small>
+            </div>
+
+            <div class="rec">
+                "Working with Premkumar was a great experience.
+                Hardworking, punctual and always ready to take
+                up challenges."
+                <small>- Classmate</small>
+            </div>
+
+            <div class="rec">
+                "He has strong knowledge of front end development
+                and writes clean, readable code."
+                <small>- Trainer</small>
+            </div>
+        </div>
+
+        <div class="rec-form">
+            <h3>Leave a Recommendation</h3>
+
+            <input type="text" id="rec-name"
+            placeholder="Name (Optional)">
+
+            <textarea id="rec-msg" rows="4"
+            placeholder="Message"></textarea>
+
+            <button id="rec-submit">Submit</button>
+        </div>
+    </section>
+
+    <!-- HOME ICON -->
+    <a id="home-icon" href="#" title="Back to top">↑</a>
+
+    <!-- POPUP -->
+    <div id="popup">
+        <div class="box">
+            <p>Thank you for submitting a recommendation!</p>
+            <button id="popup-ok">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array js</title>
+    <script>
+        //set
+        let subject=new Set([10,20,30])
+        subject.add(70);
+        //subject.clear()=>all values clear
+        console.log(subject);
+        //map
+        let product=new Map([["p1","pen"],["p2","pencil"]])
+        product.set("p3","scale")
+        console.log(product)
+        for(let[productid,productname] of product){
+            console.log("key",productid,"values",productname)
+        }
+        //array advance method=>map,filter,find,reducer
+        let salary=([20000,30000,40000,50000])
+        let result=salary.map(increament=>increament+1000)
+        console.log(result);
+        let doubleincreament=salary.map(doincreament=>doincreament*2);
+        console.log(doubleincreament);
+        let findsvalue=salary.map(find=>find==40000);
+        console.log(findsvalue);
+        //array filter
+        let number=([10,20,30,40,50]);
+        let splits=number.filter(no=>no<40)
+        console.log(splits);
+        //not array
+        let finds=number.find(d=>d==40);
+        console.log( finds)
+        console.log(typeof finds)
+        //includes
+        console.log(number.includes(20))
+        console.log(number.concat(salary));
+
+
+        
+</script>
+</head>
+<body>
+    
+</body>
+</html>

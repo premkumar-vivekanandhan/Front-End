@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+    <script>
+
+
+            //  -----1.string function
+
+        function countVowels(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        let ch = str[i].toLowerCase();
+
+        if (ch === "a" || ch === "e" || ch === "i" ||
+            ch === "o" || ch === "u") {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+let result = countVowels("Hello World");
+
+console.log("Number of vowels:", result);
+
+
+// ------2.reverse Function
+
+
+function reverseWords(str) {
+    let words = str.split(" ");
+
+    let result = words.map(function(word) {
+        return word.split("").reverse().join("");
+    });
+
+    return result.join(" ");
+}
+
+let text = "Hello World";
+
+console.log(reverseWords(text));
+
+
+
+// --- 3.math function
+
+
+function isArmstrong(num) {
+    let original = num;
+    let sum = 0;
+
+    let digits = num.toString().length;
+
+    while (num > 0) {
+        let remainder = num % 10;
+
+        sum = sum + Math.pow(remainder, digits);
+
+        num = Math.floor(num / 10);
+    }
+
+    if (sum === original) {
+        console.log(original + " is an Armstrong number");
+    } else {
+        console.log(original + " is not an Armstrong number");
+    }
+}
+
+isArmstrong(153);
+
+
+
+// ----4.Math Function Even Number
+
+
+let num;
+
+do {
+    num = Math.floor(Math.random() * 51) + 50;
+
+    console.log("Generated number:", num);
+
+} while (num % 2 !== 0);
+
+console.log("Even number generated:", num);
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

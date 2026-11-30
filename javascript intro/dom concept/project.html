@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <script src="project.js"></script>
+    <style>
+           .one{
+            background-color: black;
+            width: 500px;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 900px;
+           
+           }
+           .form{
+            color: white;
+            padding: 20px;
+  
+           }
+           .form label{
+            display: inline-block;
+            width: 80px;
+            padding-top: 5px;
+           }
+           .form button{
+            display: block;
+            margin: 10px 80px;
+            margin-top: 15px;
+            width: 100px;
+            color: green;
+            background-color: aqua;
+           }
+    </style>
+</head>
+<body>
+    
+    <div class="one" onclick="changebg()">
+        <div class="form">
+            <div>
+        <label>Name</label>
+        <input type="text"> 
+        </div>
+        <div>
+        <label>Email</label>
+        <input type="email">
+        </div>
+        <div>
+            <label>Password</label>
+        <input type="password">
+        </div>
+        <button>Login</button>
+        </div>
+    </div>
+</body>
+</html>

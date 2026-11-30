@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if&else</title>
+    <script>
+
+
+ //IF-ELSE//
+    let age=19;
+    if(age>=18){
+        console.log("you are eligible for vote")
+    }
+    else{
+        console.log("you are not eligible  for vote")
+    }
+    let cash=5000;
+    let WithdrawAmount=6000;
+    if(cash>=WithdrawAmount){
+        console.log("Withdrawal Successfully")
+    }
+    else{
+        console.log("influcient Balance")
+    }
+
+
+        //IF,ELSE-IF//
+    let mark=50;
+    if (mark >= 90){
+        console.log("your grade is A")
+    }
+    else if(mark >= 75){
+        console.log("your grade is B")
+    }
+    else if(mark >= 50){
+        console.log("your grade is C")
+    }
+    else{
+        console.log("Fail")
+    }
+
+    let CurrentUnit=101;
+
+    if(CurrentUnit <= 100 ){
+        console.log("Bill Amout ₹100")
+    }
+    else if(CurrentUnit <= 200){
+        console.log("Bill Amout ₹200")
+    }
+    else if(CurrentUnit <= 300){
+        console.log("Bill Amout ₹400")
+    }
+    else{
+        console.log("Bill Amount ₹600")
+    }
+    
+    let PurchaseAmount=2000
+    if(PurchaseAmount>=10000){
+        console.log("you get 30% discount")
+    }
+    else if(PurchaseAmount>=5000){
+        console.log("you get 20% discount")
+    }
+    else if(PurchaseAmount>=2000){
+        console.log("you get 10% discount")
+    }
+    else{
+        console.log("no discount")
+    }
+   
+
+    //SWITCH STATEMENT
+
+    let a=20;
+    let b=10;
+    let operator="+"
+    switch(operator){
+        case "+":
+            console.log(a+b)
+            break;
+        case "-":
+            console.log(a-b)
+            break;
+        case "*":
+            console.log(a*b)
+            break;
+        case "/":
+            console.log(a/b)
+            break;
+        case "%":
+            console.log(a%b)
+            break;
+        default:
+            console.log("invalid")
+    }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

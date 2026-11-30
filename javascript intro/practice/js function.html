@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+    <script>
+        function hello(){
+            console.log("Hello World")
+        }
+        hello();
+
+        function great(name){
+            console.log("welcome",name)
+        }
+        great("prem");
+        great("kumar")
+
+        function student(name){
+            console.log("hello",name)
+        }
+        student("arun")
+        student("kumar")
+
+
+
+        function name(a,b){
+            return a+b;
+        }
+        let x=name("prem","kumar")
+        console.log(x);
+
+        function shop(pen,pencil){
+            return pen+pencil;
+        }
+        let a=shop("Stylish","Natraj")
+        console.log(a)
+
+
+        //FUNCTION EXPRESSION//
+        let greeting = function(){
+               console.log("welcome")
+        }
+        greeting();
+
+        let greet = function(){
+            return "hi!";
+        }
+        console.log(greet());
+
+
+
+        //ARROW FUNCTION//
+        let sum = (a,b) =>{
+            return a+b;
+        }
+
+        console.log(sum(3,7));
+
+
+        let fruit = (a,b) => a+b;
+            console.log(fruit("apple","orenge"))
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
